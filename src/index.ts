@@ -1204,7 +1204,7 @@ export const coefficientOfPerformance = HUnit.define({
 })
 export const energyEfficiencyRatio = HUnit.define({
 	ids: ['energy_efficiency_ratio', 'Btu/Wh', 'EER'],
-	scale: 0.2930832356,
+	scale: 0.2930710701722222,
 	offset: 0,
 	quantity: 'cooling efficiency',
 })
@@ -1450,21 +1450,21 @@ export const gigawattHour = HUnit.define({
 })
 export const btu = HUnit.define({
 	ids: ['btu', 'BTU'],
-	scale: 1054.852,
+	scale: 1055.05585262,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy',
 })
 export const kilobtu = HUnit.define({
 	ids: ['kilobtu', 'kBTU'],
-	scale: 1054852,
+	scale: 1055055.85262,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy',
 })
 export const megabtu = HUnit.define({
 	ids: ['megabtu', 'MBTU', 'MMBTU'],
-	scale: 1054852000,
+	scale: 1055055852.62,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy',
@@ -1485,7 +1485,7 @@ export const calorie = HUnit.define({
 })
 export const therm = HUnit.define({
 	ids: ['therm'],
-	scale: 105506000,
+	scale: 105505585.262,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy',
@@ -1673,21 +1673,21 @@ export const megajoulesPerSquareFoot = HUnit.define({
 })
 export const btuPerSquareFoot = HUnit.define({
 	ids: ['btu_per_square_foot', 'BTU/ft²'],
-	scale: 11354.33731957,
+	scale: 11356.526682226977,
 	offset: 0,
 	dimensions: { kg: 1, m: 0, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy by area',
 })
 export const kilobtuPerSquareFoot = HUnit.define({
 	ids: ['kilobtu_per_square_foot', 'kBTU/ft²'],
-	scale: 11354337.31957,
+	scale: 11356526.682226976,
 	offset: 0,
 	dimensions: { kg: 1, m: 0, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy by area',
 })
 export const megabtuPerSquareFoot = HUnit.define({
 	ids: ['megabtu_per_square_foot', 'MBTU/ft²'],
-	scale: 11354337319.57,
+	scale: 11356526682.226976,
 	offset: 0,
 	dimensions: { kg: 1, m: 0, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'energy by area',
@@ -1740,7 +1740,7 @@ export const joulesPerKilogramDryAir = HUnit.define({
 })
 export const btuPerPound = HUnit.define({
 	ids: ['btu_per_pound', 'BTU/lb'],
-	scale: 2325.5576058607867,
+	scale: 2326,
 	offset: 0,
 	dimensions: { kg: 0, m: 2, sec: -2, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'enthalpy',
@@ -2310,14 +2310,14 @@ export const gigawatt = HUnit.define({
 })
 export const btusPerHour = HUnit.define({
 	ids: ['btus_per_hour', 'BTU/h'],
-	scale: 0.292875,
+	scale: 0.2930710701722222,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -3, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'power',
 })
 export const thermsPerHour = HUnit.define({
 	ids: ['therms_per_hour', 'therm/h'],
-	scale: 29287.5,
+	scale: 29307.10701722222,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -3, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'power',
@@ -2345,14 +2345,14 @@ export const tonsRefrigeration = HUnit.define({
 })
 export const kilobtusPerHour = HUnit.define({
 	ids: ['kilobtus_per_hour', 'kBTU/h'],
-	scale: 293.07107017222,
+	scale: 293.0710701722222,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -3, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'power',
 })
 export const megabtusPerHour = HUnit.define({
 	ids: ['megabtus_per_hour', 'MBTU/h', 'MMBTU/h'],
-	scale: 293071.07017222,
+	scale: 293071.0701722222,
 	offset: 0,
 	dimensions: { kg: 1, m: 2, sec: -3, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'power',
@@ -2417,7 +2417,7 @@ export const kilowattsPerSquareFoot = HUnit.define({
 })
 export const kilobtusPerHourPerSquareFoot = HUnit.define({
 	ids: ['kilobtus_per_hour_per_square_foot', 'kBTU/h/ft²'],
-	scale: 3153.8257472,
+	scale: 3154.590745063049,
 	offset: 0,
 	dimensions: { kg: 1, m: 0, sec: -3, K: 0, A: 0, mol: 0, cd: 0 },
 	quantity: 'power by area',
