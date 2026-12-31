@@ -23,7 +23,7 @@
 	"scripts": {
 		"lint": "eslint --ext .ts .",
 		"format": "prettier-eslint \"./**/*.ts\" --write",
-		"test": "npm run lint",
+		"test": "npm run lint && ts-node --compiler-options={\\\"module\\\":\\\"commonjs\\\"} ./units/conversions.test.ts",
 		"doc": "typedoc ./src --excludePrivate",
 		"build": "npm run build:clean && npm run build:units && tsc --project ./tsconfig.build.json && npx rollup --file=dist/index.es.js -- build/index.js && npx rollup --format=cjs --file=dist/index.js -- build/index.js && npx copyfiles -u 1 \"./build/**/*.d.ts\" ./dist",
 		"build:clean": "rimraf ./dist && rimraf ./build",
